@@ -13,3 +13,11 @@
 `git checkout <Branchname>` - switch branches  
 `git status` - check status of your repository (very helpful before calling `git add`)  
 `git help` - provides some helpful commands  
+
+### Keeping your Repository up to date 
+#### Initialization
+`git remote add upstream https://github.com/NaNaDi/Programming_Tutorial.git`
+
+#### Refreshing 
+`git fetch upstream`
+`git merge upstream/master`

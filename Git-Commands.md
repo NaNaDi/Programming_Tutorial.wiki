@@ -19,5 +19,5 @@
 `git remote add upstream https://github.com/NaNaDi/Programming_Tutorial.git`
 
 #### Refreshing 
-`git fetch upstream`
+`git fetch upstream`  
 `git merge upstream/master`
